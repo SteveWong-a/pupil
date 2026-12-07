@@ -14,12 +14,12 @@ export function Hero({ ref, cueRef, onOpenModal }: HeroProps) {
   return (
     <header ref={ref} className={styles.hero}>
       <h1 className={styles.title}>
-        Pupil watches your Mac <br />
-        <em>when you can&apos;t.</em>
+        A pupil who watches your Mac <br />
+        <em>when you aren&apos;t.</em>
       </h1>
       <p className={styles.lede}>
-        Step away for a minute in the library or a cafe. Pupil blurs your screen if someone peeks, and sounds an alarm if
-        someone grabs your laptop.
+        A tripwire for your Mac. It blurs your screen when someone&apos;s snooping, and sounds an alarm when
+        someone&apos;s stealing.
       </p>
       <div className={styles.cta}>
         <div className={styles.actions}>
